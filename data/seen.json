@@ -324,6 +324,7 @@
   "greenhouse:figma:6291572004",
   "greenhouse:figma:6293029004",
   "greenhouse:figma:6295398004",
+  "greenhouse:figma:6298084004",
   "greenhouse:gitlab:8396674002",
   "greenhouse:gitlab:8448283002",
   "greenhouse:gitlab:8451512002",
@@ -946,6 +947,7 @@
   "greenhouse:gitlab:8978340002",
   "greenhouse:gitlab:8979205002",
   "greenhouse:gitlab:8979358002",
+  "greenhouse:gitlab:8980011002",
   "greenhouse:gitlab:8980155002",
   "greenhouse:gitlab:8980159002",
   "greenhouse:gitlab:8980289002",
@@ -965,6 +967,10 @@
   "greenhouse:gitlab:8989026002",
   "greenhouse:gitlab:8989579002",
   "greenhouse:gitlab:8989582002",
+  "greenhouse:gitlab:8992216002",
+  "greenhouse:gitlab:8992233002",
+  "greenhouse:gitlab:8992239002",
+  "greenhouse:gitlab:8992489002",
   "greenhouse:robinhood:4738660",
   "greenhouse:robinhood:5319465",
   "greenhouse:robinhood:5616144",
@@ -1413,6 +1419,7 @@
   "greenhouse:robinhood:8477149",
   "greenhouse:robinhood:8477154",
   "greenhouse:robinhood:8477226",
+  "greenhouse:robinhood:8477277",
   "greenhouse:robinhood:8477674",
   "greenhouse:robinhood:8477799",
   "greenhouse:robinhood:8477801",
@@ -1424,5 +1431,6 @@
   "greenhouse:robinhood:8477909",
   "greenhouse:robinhood:8486131",
   "greenhouse:robinhood:8488643",
-  "greenhouse:robinhood:8496628"
+  "greenhouse:robinhood:8496628",
+  "greenhouse:robinhood:8500641"
 ]
